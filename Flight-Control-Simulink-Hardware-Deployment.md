@@ -1,1 +1,1 @@
-This will be available soon.
+This video will be available soon.
